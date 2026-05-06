@@ -131,7 +131,7 @@ The project successfully evolved from a basic UI into a **premium, startup-level
 
 ## 👤 Author
 
-**Shivam Gautam**
+**Divyansh Raikwar**
 B.Tech CSE Student
 
 ---
